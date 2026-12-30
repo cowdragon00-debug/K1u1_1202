@@ -1,0 +1,11 @@
+#top {
+color: red;    
+}
+#wrap {
+    margin: 0 auto; 
+    background-color: bisque;
+    width: 940px;
+}
+.con1 {
+    margin: 0 auto;
+}

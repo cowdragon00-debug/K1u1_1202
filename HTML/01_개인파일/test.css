@@ -1,0 +1,25 @@
+.box1 {
+    background-color: bisque;
+    width: 600px;
+    height: 600px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+}
+.box2 {
+    background-color: aqua;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+}
+.box3 {
+    background-color: aquamarine;    
+    width: 60px;
+    height: 60px;
+}
+.box4 {
+    background-color: blue;
+    width: 60px;
+    height: 60px;
+}
